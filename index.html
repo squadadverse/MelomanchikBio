@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melomanchik | Bio</title>
+    <style>
+        /* Основные настройки и сброс стилей */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            /* Градиентный фон для атмосферы */
+            background: radial-gradient(circle at 50% 10%, #1a0b2e 0%, #000000 70%);
+        }
+
+        /* Контейнер карточки (Glassmorphism эффект) */
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+            box-shadow: 0 0 30px rgba(138, 43, 226, 0.2);
+            animation: fadeIn 1.5s ease;
+        }
+
+        /* Аватарка (заглушка, можно вставить свое фото) */
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #8A2BE2, #4B0082);
+            margin: 0 auto 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 50px;
+            border: 3px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 0 20px rgba(138, 43, 226, 0.5);
+        }
+
+        /* Имя пользователя */
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+            background: linear-gradient(90deg, #fff, #a29bfe);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 700;
+        }
+
+        /* Бейдж сквада */
+        .squad-badge {
+            display: inline-block;
+            background: rgba(138, 43, 226, 0.2);
+            color: #dcd6f7;
+            padding: 5px 15px;
+            border-radius: 15px;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            border: 1px solid rgba(138, 43, 226, 0.4);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Описание */
+        .bio {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #b3b3b3;
+            margin-bottom: 30px;
+        }
+
+        .highlight {
+            color: #ffffff;
+            font-weight: 500;
+        }
+
+        /* Кнопка соцсети */
+        .social-link {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            background: linear-gradient(45deg, #0088cc, #005f8f);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            width: 100%;
+        }
+
+        .social-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 136, 204, 0.4);
+        }
+
+        /* Анимация появления */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="avatar">M</div>
+
+        <h1>Melomanchik</h1>
+        
+        <div class="squad-badge">Darkside Squad</div>
+
+        <p class="bio">
+            Тот самый человек, любовник Хакоба <br>
+            <span class="highlight">Держит людей в подвале и страхе, и трахе</span> и настоящий профи своего дела. 
+            Всегда на позитивной волне и заряжает спермой окружающих.
+        </p>
+
+        <a href="https://t.me/melomanch1k_1" class="social-link" target="_blank">
+            Написать в Telegram ✈️
+        </a>
+    </div>
+
+</body>
+</html>
